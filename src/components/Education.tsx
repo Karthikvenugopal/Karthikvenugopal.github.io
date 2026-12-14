@@ -5,7 +5,7 @@ const education = [
     school: "University of Southern California",
     shortName: "USC",
     degree: "MS in Computer Science",
-    gpa: "3.77 / 4.00",
+    gpa: "3.80 / 4.00",
     period: "Jan 2025 \u2014 Dec 2026",
     location: "Los Angeles, CA",
     courses: [

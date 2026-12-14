@@ -25,7 +25,7 @@ export default function Hero() {
           <div className="mt-7 font-mono text-[0.7rem] uppercase tracking-[0.18em] text-muted leading-relaxed">
             <p>Los Angeles, CA</p>
             <p>USC · MS Computer Science</p>
-            <p>GPA 3.77 / 4.00</p>
+            <p>GPA 3.80 / 4.00</p>
           </div>
         </div>
 
